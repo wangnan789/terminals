@@ -248,4 +248,4 @@ fi
 - `$_` 代表上一条命令的最后一个参数，避免重复输入长路径
 - 将复杂的别名拆分到 `~/.bash_aliases`，在 `.bashrc` 中 `source` 引入
 - 使用 `type 命令名` 查看别名/函数的实际定义，排查冲突
-- 定期用 `time bash -i -c exit` 检测启动耗时，目标控制在 200ms 以内
+- 定期用 `time bash -i -c exit ; echo` 检测启动耗时，目标控制在 200ms 以内
